@@ -1,5 +1,6 @@
 {
     "recommendations": [
-        "msrvida.vscode-sanddance"
+        "msrvida.vscode-sanddance",
+        "mechatroner.rainbow-csv"
     ]
 }
