@@ -50,7 +50,9 @@ This will produce:
 ```bash
 git_file_history_enriched.csv
 ```
-Columns:
+
+That csv should have the following columns:
+
 | Column               | Description                                        |
 | -------------------- | -------------------------------------------------- |
 | commit               | Git commit hash                                    |
