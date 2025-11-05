@@ -1,6 +1,6 @@
 # Git Repo Analyzer
 
-A bash script to extract the file-level commit history of a Git repository, providing insight for code ownership and team composition.
+A bash script to extract the file-level commit history of a Git repository, providing insight for code ownership and single points of failure from a team composition perspective.
 
 This could help teams identify **single-owner files**, **bus-factor risks**, and **knowledge gaps** in a codebase. It is also possible to identify **hotspot files**, ergo candidates for refactoring and responsibility splitting.
 
