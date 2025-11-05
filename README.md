@@ -69,23 +69,29 @@ Bus-factor analysis: Identify files owned by a single developer.
 
 Knowledge gap assessment: Find files with few contributors.
 
-Visualization: Use SandDance or Excel to create:
+## Visualization
 
-Bar charts showing file commit history
+Use SandDance or Excel to create:
 
-Heatmaps of primary_author_ratio to spot single-owner files
+- Bar charts showing file commit history
+
+- Heatmaps of primary_author_ratio to spot single-owner files
 
 ### Examples
-Using Microsoft Sanddance for visualization, across a repo, which files are only touched by mostly one author:
+
+Using Microsoft Sanddance for visualization, across a repo, structuring your data as shown in the screenshot you could "ask"
+> Which files are only touched by mostly one author?
+
 ![Example image of a single individual ownership risk](sanddance_example.png)
 One way to read this data could be:
 > Juha might be the only one who knows how these red/orange-marked files work
 
+And if filtering for a single file, the question could be
+> Which users have touched this file over time
 
-And if filtering for a single file, which users have touched this file over time: 
 ![Example image of a single file with individual ownership risk](sanddance_example2.png)
 One way to read this image could be
-> Several people have touched this file over time, but historically its mostly Juha.
+> Several people have touched this file over time, but its mostly Juha.
 
 ## Limitations
 
