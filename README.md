@@ -1,8 +1,10 @@
-# Git File History Enrichment
+# Git Repo Analyzer
 
-A tool to extract and analyze the file-level commit history of a Git repository, enriched with metrics for code ownership and collaboration.  
+A bash script to extract the file-level commit history of a Git repository, providing insight for code ownership and team composition.
 
-This can help teams identify **single-owner files**, **bus-factor risks**, and **knowledge gaps** in a codebase.
+This could help teams identify **single-owner files**, **bus-factor risks**, and **knowledge gaps** in a codebase. It is also possible to identify **hotspot files**, ergo candidates for refactoring and responsibility splitting.
+
+Less useful learnings (but arguably interesting depending on your disposition) could be "dead" files, e.g. last modification was very long ago. That could mean the file is forgotten, or simply perfect as it is :)
 
 ---
 
