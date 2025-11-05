@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =============================================================================
-# git_file_history_enriched.sh
+# git_file_history.sh
 # -----------------------------------------------------------------------------
 # Description:
 #   Extracts the complete file-level commit history from a Git repository
@@ -31,7 +31,7 @@ set -euo pipefail  # Exit on error, unset variable, or pipeline failure
 # -----------------------------------------------------------------------------
 # Variables
 # -----------------------------------------------------------------------------
-OUTFILE="git_file_history_enriched.csv"
+OUTFILE="git_file_history.csv"
 TMPBASE=$(mktemp)  # Temporary folder/file prefix
 trap "rm -f $TMPBASE"* EXIT  # Clean up temp files on exit
 

@@ -39,7 +39,7 @@ cd <repo_name>
 Make the script executable:
 
 ```bash
-chmod +x git_file_history_enriched.sh
+chmod +x git_file_history.sh
 ```
 
 ## Usage
@@ -47,13 +47,13 @@ chmod +x git_file_history_enriched.sh
 Run the script inside a Git repository:
 
 ```bash
-./git_file_history_enriched.sh
+./git_file_history.sh
 ```
 
 This will produce:
 
 ```bash
-git_file_history_enriched.csv
+git_file_history.csv
 ```
 
 That csv should have the following columns:
