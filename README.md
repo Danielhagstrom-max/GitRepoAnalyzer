@@ -101,13 +101,17 @@ That means every row in the CSV reflects the current ownership metrics, not how 
 As a result, it’s best used to identify today’s ownership hotspots, not to track historical improvements in knowledge sharing.
 With some modifications, it could be extended to compute these values per commit (i.e., over time), but that’s outside the scope of this initial implementation.
 
-## Notes
+### File renames
 
-Handles file renames via Git's -M flag.
+Handles file renames via [Git's -M flag](https://git-scm.com/docs/git-log#Documentation/git-log.txt--Mn) with default thresholds, which at writing moment means a 50% similarity index. Tweak this value if needed.
 
-Chronological commit sorting ensures file_commit_index represents historical order.
+## Notes and tricks
 
-Works for standard branches by default; can be extended to include all branches with git log --all.
+- Chronological commit sorting ensures file_commit_index represents historical order.
+
+- Works for standard branches by default; can be extended to include all branches with git log --all.
+
+- .gitmailmap files can be used to map the same human across several user names and emails. [See documentation](https://git-scm.com/docs/gitmailmap).
 
 ## License
 
