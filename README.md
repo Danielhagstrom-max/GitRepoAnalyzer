@@ -48,7 +48,7 @@ Run the script inside a Git repository:
 ```
 This will produce:
 ```bash
-git_file_history_enriched.sh
+git_file_history_enriched.csv
 ```
 Columns:
 | Column               | Description                                        |
