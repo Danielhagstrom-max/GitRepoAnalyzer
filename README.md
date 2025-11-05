@@ -37,16 +37,21 @@ cd <repo_name>
 ```
 
 Make the script executable:
+
 ```bash
 chmod +x git_file_history_enriched.sh
 ```
 
 ## Usage
+
 Run the script inside a Git repository:
+
 ```bash
 ./git_file_history_enriched.sh
 ```
+
 This will produce:
+
 ```bash
 git_file_history_enriched.csv
 ```
@@ -96,6 +101,8 @@ One way to read this image could be
 > Several people have touched this file over time, but its mostly Juha.
 
 ## Limitations
+
+### Calculated fields
 
 This script calculates `unique_authors` and `primary_author_ratio` as of the latest commit for each file.
 That means every row in the CSV reflects the current ownership metrics, not how they evolved over time.
